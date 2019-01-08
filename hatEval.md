@@ -17,3 +17,7 @@
 - ULMFiT:
   - [Paper](https://arxiv.org/pdf/1801.06146.pdf)
   - Based on AWD-LSTM language model [(Merity et al., 2017a)](https://arxiv.org/pdf/1708.02182.pdf)
+
+## Install
+
+`mkvirtualenv --python=/usr/bin/python3 hateval`
