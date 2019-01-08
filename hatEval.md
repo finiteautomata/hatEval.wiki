@@ -7,4 +7,13 @@
 
 ## Neural Language Models
 
-Put links here!
+[Introductory article](https://thegradient.pub/nlp-imagenet/)
+
+- ELMo: Bidirectional Language Model
+  - [Paper](https://arxiv.org/pdf/1802.05365.pdf)
+  - [Homepage](https://allennlp.org/elmo)
+    - [Tutorial](https://github.com/allenai/allennlp/blob/master/tutorials/how_to/elmo.md)
+  - [ELMoForManyLangs](https://github.com/HIT-SCIR/ELMoForManyLangs)
+- ULMFiT:
+  - [Paper](https://arxiv.org/pdf/1801.06146.pdf)
+  - Based on AWD-LSTM language model [(Merity et al., 2017a)](https://arxiv.org/pdf/1708.02182.pdf)
