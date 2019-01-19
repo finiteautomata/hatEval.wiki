@@ -17,6 +17,13 @@
 - ULMFiT:
   - [Paper](https://arxiv.org/pdf/1801.06146.pdf)
   - Based on AWD-LSTM language model [(Merity et al., 2017a)](https://arxiv.org/pdf/1708.02182.pdf)
+- BERT:
+  - [Paper](https://arxiv.org/abs/1810.04805)
+  - [Official implementation (TensorFlow)](https://github.com/google-research/bert)
+  - [PyTorch version](https://github.com/huggingface/pytorch-pretrained-BERT)
+
+- https://gluon-nlp.mxnet.io/index.html
+
 
 ## Install
 
