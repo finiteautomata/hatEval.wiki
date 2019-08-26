@@ -4,6 +4,8 @@
 
 * [Repo](https://github.com/msang/hateval/tree/master/SemEval2019-Task5)
 
+* [Results](https://docs.google.com/spreadsheets/d/1wSFKh1hvwwQIoY8_XBVkhjxacDmwXFpkshYzLx4bw-0/edit#gid=451735777)
+
 
 ## Neural Language Models
 
